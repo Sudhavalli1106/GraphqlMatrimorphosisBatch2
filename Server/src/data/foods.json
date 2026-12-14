@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1", "name": "Margherita Pizza", "description": "Classic pizza with tomato, mozzarella and basil",
+    "price": 299, "available": true,
+    "category": { "id": "c1", "name": "Pizza", "description": "Oven-baked pizzas", "imageUrl": "https://example.com/pizza.jpg" },
+    "ingredients": ["Dough", "Tomato sauce", "Mozzarella", "Basil"],
+    "reviews": [
+      { "user": "Asha", "comment": "Cheesy and fresh", "rating": 4.5, "date": "2026-01-10" },
+      { "user": "Ravi", "comment": "Good crust", "rating": 4, "date": "2026-02-02" }
+    ]
+  },
+  {
+    "id": "2", "name": "Farmhouse Pizza", "description": "Loaded with fresh veggies",
+    "price": 399, "available": true,
+    "category": { "id": "c1", "name": "Pizza", "description": "Oven-baked pizzas", "imageUrl": "https://example.com/pizza.jpg" },
+    "ingredients": ["Dough", "Capsicum", "Onion", "Mushroom", "Mozzarella"],
+    "reviews": [{ "user": "Meena", "comment": "Loved the veggies", "rating": 4.2, "date": "2026-03-05" }]
+  },
+  {
+    "id": "3", "name": "Veg Burger", "description": "Crispy patty with lettuce and mayo",
+    "price": 149, "available": true,
+    "category": { "id": "c2", "name": "Burger", "description": "Juicy burgers", "imageUrl": "https://example.com/burger.jpg" },
+    "ingredients": ["Bun", "Veg patty", "Lettuce", "Mayo"],
+    "reviews": [{ "user": "Karthik", "comment": "Crispy!", "rating": 3.8, "date": "2026-01-22" }]
+  },
+  {
+    "id": "4", "name": "Chicken Burger", "description": "Grilled chicken with cheese",
+    "price": 199, "available": false,
+    "category": { "id": "c2", "name": "Burger", "description": "Juicy burgers", "imageUrl": "https://example.com/burger.jpg" },
+    "ingredients": ["Bun", "Chicken patty", "Cheese", "Onion"],
+    "reviews": []
+  },
+  {
+    "id": "5", "name": "Chocolate Brownie", "description": "Warm brownie with fudge",
+    "price": 129, "available": true,
+    "category": { "id": "c3", "name": "Dessert", "description": "Sweet treats", "imageUrl": "https://example.com/dessert.jpg" },
+    "ingredients": ["Chocolate", "Flour", "Butter", "Sugar"],
+    "reviews": [{ "user": "Divya", "comment": "Super rich", "rating": 5, "date": "2026-04-14" }]
+  },
+  {
+    "id": "6", "name": "Masala Dosa", "description": "Crispy dosa with potato masala",
+    "price": 99, "available": true,
+    "category": { "id": "c4", "name": "South Indian", "description": "Traditional breakfast and meals", "imageUrl": "https://example.com/dosa.jpg" },
+    "ingredients": ["Rice batter", "Potato", "Onion", "Spices"],
+    "reviews": [{ "user": "Suresh", "comment": "Perfectly crispy", "rating": 4.7, "date": "2026-05-01" }]
+  }
+]
